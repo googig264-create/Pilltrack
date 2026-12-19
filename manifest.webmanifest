@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "PillTrack \u2013 Personal Medication Manager",
+  "name": "PillTrack \u2014 Horizon Edition",
   "short_name": "PillTrack",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1120",
-  "theme_color": "#087f75",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0d9488",
   "icons": [
     {
       "src": "icon-192.png",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Personal medication tracker, inventory and health journal"
 }
