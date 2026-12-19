@@ -1,4 +1,4 @@
-# PillTrack 6.4 — Elegance Edition
+# PillTrack 6.7 — Swift Edition
 
 [Open PillTrack](https://googig264-create.github.io/Pilltrack/)
 
@@ -13,5 +13,11 @@ New shield/capsule icons, versioned icon URLs, public-link sharing, removal of K
 ## Install
 Upload all six files to the repository root. Existing installed shortcuts may retain old icons; back up before changing installation. Background reminders are not guaranteed.
 
-## 6.4 changes
+## 6.7 changes
 Four color-coded SVG time-of-day icons in dose cards and timeline, with light/dark gradients. Existing storage and inventory logic retained.
+
+## Flow update
+Timeline groups by time of day, filters by recorded status, and opens the exact dose card.
+
+### Swift update
+Today timeline includes a progress summary, next unrecorded dose, and a direct Taken action using the existing dose controls.
